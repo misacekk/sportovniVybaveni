@@ -13,7 +13,7 @@ public class Kolo implements vybaveni{
 
     @Override
     public void vypisInformace() {
-        System.out.println("Kolo: "+vyrobce+", "+eviCislo+", dostupné: "+(dostupnost ? "ano" : "ne"));
+        System.out.println(getName()+": "+vyrobce+", "+eviCislo+", dostupné: "+(dostupnost ? "ano" : "ne"));
 
 
     }

@@ -40,11 +40,11 @@ public class Elektrokolobezka implements vybaveni{
 
     @Override
     public void vypisInformace() {
-        System.out.println("Elektrokoloběžka: "+vyrobce+", "+eviCislo+", "+maxDojezd+" km, dostupné: "+(dostupnost ? "ano" : "ne"));
+        System.out.println(getName()+": "+vyrobce+", "+eviCislo+", "+maxDojezd+" km, dostupné: "+(dostupnost ? "ano" : "ne"));
     }
 
     @Override
     public String getName() {
-        return "Kolo";
+        return "Elektrokoloběžka";
     }
 }

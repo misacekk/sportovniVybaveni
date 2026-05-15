@@ -40,11 +40,11 @@ public class Lyze implements vybaveni{
 
     @Override
     public void vypisInformace() {
-        System.out.println("Lyže: "+vyrobce+", "+eviCislo+", "+delkaLyzi+" cm, dostupné: "+(dostupnost ? "ano" : "ne"));
+        System.out.println(getName()+": "+vyrobce+", "+eviCislo+", "+delkaLyzi+" cm, dostupné: "+(dostupnost ? "ano" : "ne"));
     }
 
     @Override
     public String getName() {
-        return "Kolo";
+        return "Lyže";
     }
 }
